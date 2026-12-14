@@ -1,7 +1,7 @@
 # Võ Lâm Truyền Kỳ I — Offline ARPG (PC & Android)
 
 > **Tác giả:** Nguyễn Quốc Bảo - Hội quán võ lâm offline  
-> **Phiên bản hiện tại:** `v0.4` · **Nền tảng:** PC (Windows Portable) & Android (APK `arm64-v8a`) · **Chế độ chơi:** 100% Offline
+> **Phiên bản hiện tại:** `v0.4` (PC Portable) · **`v0.4.1` (Android APK)** · **Chế độ chơi:** 100% Offline
 
 ---
 
@@ -13,19 +13,19 @@ https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
 | **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.4-PC-Portable.zip` | ~1.52 GiB (`1,635,072,804` bytes) | [Tải bản PC Portable (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4-PC-Portable.zip) |
-| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.4.apk` | ~1.53 GiB (`1,639,816,112` bytes) | [Tải bản Android (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.apk) |
+| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.4.1.apk` | ~1.55 GiB (`1,662,771,870` bytes) | [Tải bản Android v0.4.1 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.1.apk) |
 
 ### Hướng dẫn cài đặt nhanh
 - **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.4-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
-- **Trên Android:** Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** (để cài APK và giải nén dữ liệu ở lần mở đầu tiên) → cài `VLTK1-Offline-ARPG-v0.4.apk`.
+- **Trên Android:** Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** (để cài APK và giải nén dữ liệu ở lần mở đầu tiên) → cài `VLTK1-Offline-ARPG-v0.4.1.apk` (cài đè trực tiếp lên v0.4, giữ nguyên nhân vật).
   - Nếu cài từ máy tính qua ADB gặp lỗi stream gói lớn 1.5 GB, dùng cờ `--no-streaming`:
     ```powershell
-    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.4.apk
+    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.4.1.apk
     ```
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
 - `VLTK1-Offline-ARPG-v0.4-PC-Portable.zip`: `28B6BADD22AA2C917512B6BD5401A23562854BD57FC9AA7C9B0E615868672ABE`
-- `VLTK1-Offline-ARPG-v0.4.apk`: `968F1F1A6C7E70ABC1F4C12BAB6794DE2106FB1650CC6A3A0385AD525552A2E8`
+- `VLTK1-Offline-ARPG-v0.4.1.apk`: `AE28BE2D5E5414A82012758BFACAF217429FA7A54D708661A67A8EADE00CF6F3`
 
 ---
 
