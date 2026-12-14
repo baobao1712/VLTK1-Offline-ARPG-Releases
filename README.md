@@ -12,8 +12,8 @@ https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
-| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip` | ~1.52 GiB (`1,635,069,810` bytes) | [Tải bản PC Portable (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.3/VLTK1-Offline-ARPG-v0.3-PC-Portable.zip) |
-| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.3.apk` | ~1.53 GiB (`1,639,812,243` bytes) | [Tải bản Android (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.3/VLTK1-Offline-ARPG-v0.3.apk) |
+| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip` | ~1.52 GiB (`1,635,072,804` bytes) | [Tải bản PC Portable (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.3/VLTK1-Offline-ARPG-v0.3-PC-Portable.zip) |
+| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.3.apk` | ~1.53 GiB (`1,639,816,112` bytes) | [Tải bản Android (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.3/VLTK1-Offline-ARPG-v0.3.apk) |
 
 ### Hướng dẫn cài đặt nhanh
 - **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
@@ -24,8 +24,8 @@ https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
     ```
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
-- `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip`: `FD1ADE89D7E4D6268B7F5C5F5C8C8127F5509621288973F9CB5C97615D268F4B`
-- `VLTK1-Offline-ARPG-v0.3.apk`: `28A84DDB1E34056FD781CAEB8A3A2493B0B30511A0017115C45EE09C16D8878A`
+- `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip`: `17EAFD3B565399B04666677F17EB4051724EECFD23BD4BE54305EC6FA10077A0`
+- `VLTK1-Offline-ARPG-v0.3.apk`: `1BE09A15295EED3C7A66DB418E239A1E825C9B3515CF64DDF2BAF10ED655FDE3`
 
 ---
 
