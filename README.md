@@ -1,31 +1,31 @@
 # Võ Lâm Truyền Kỳ I — Offline ARPG (PC & Android)
 
 > **Tác giả:** Nguyễn Quốc Bảo - Hội quán võ lâm offline  
-> **Phiên bản hiện tại:** `v0.2` · **Nền tảng:** PC (Windows Portable) & Android (APK `arm64-v8a`) · **Chế độ chơi:** 100% Offline
+> **Phiên bản hiện tại:** `v0.3` · **Nền tảng:** PC (Windows Portable) & Android (APK `arm64-v8a`) · **Chế độ chơi:** 100% Offline
 
 ---
 
-## Tải game (Download v0.2)
+## Tải game (Download v0.3)
 
 👉 **Trang tải chính thức (luôn cập nhật bản mới nhất):**  
 https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
-| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.2-PC-Portable.zip` | ~1.52 GiB (`1,634,860,543` bytes) | [Tải bản PC Portable (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.2/VLTK1-Offline-ARPG-v0.2-PC-Portable.zip) |
-| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.2.apk` | ~1.53 GiB (`1,639,854,429` bytes) | [Tải bản Android (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.2/VLTK1-Offline-ARPG-v0.2.apk) |
+| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip` | ~1.52 GiB (`1,635,069,810` bytes) | [Tải bản PC Portable (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.3/VLTK1-Offline-ARPG-v0.3-PC-Portable.zip) |
+| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.3.apk` | ~1.53 GiB (`1,639,812,243` bytes) | [Tải bản Android (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.3/VLTK1-Offline-ARPG-v0.3.apk) |
 
 ### Hướng dẫn cài đặt nhanh
-- **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.2-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
-- **Trên Android:** Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** (để cài APK và giải nén dữ liệu ở lần mở đầu tiên) → cài `VLTK1-Offline-ARPG-v0.2.apk`.
+- **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
+- **Trên Android:** Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** (để cài APK và giải nén dữ liệu ở lần mở đầu tiên) → cài `VLTK1-Offline-ARPG-v0.3.apk`.
   - Nếu cài từ máy tính qua ADB gặp lỗi stream gói lớn 1.5 GB, dùng cờ `--no-streaming`:
     ```powershell
-    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.2.apk
+    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.3.apk
     ```
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
-- `VLTK1-Offline-ARPG-v0.2-PC-Portable.zip`: `5FF446D2E7381C3164580C5FA2A8573DA556B3422FD3DDCA93C7DD08B298456E`
-- `VLTK1-Offline-ARPG-v0.2.apk`: `26464AE99E05754DFA0366089A28C648043470928677825F6B37C0C6A40E510C`
+- `VLTK1-Offline-ARPG-v0.3-PC-Portable.zip`: `FD1ADE89D7E4D6268B7F5C5F5C8C8127F5509621288973F9CB5C97615D268F4B`
+- `VLTK1-Offline-ARPG-v0.3.apk`: `28A84DDB1E34056FD781CAEB8A3A2493B0B30511A0017115C45EE09C16D8878A`
 
 ---
 
@@ -49,8 +49,9 @@ Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước và
 - Hệ thống võ công sâu từ chiêu nhập môn, trấn phái **6x**, tuyệt kỹ **9x**, **120**, **Thất Truyền 110**, **Đại Thừa 150 / 180**, kèm kỹ năng **Khinh Công** riêng (không dùng trên ngựa, chặn vật cản chuẩn VLTK 1).
 - Hỗ trợ chọn chế độ **Thường** (tự do giới tính Nam/Nữ các phái) hoặc **Cổ Điển** (giữ nguyên luật giới tính gốc) khi tạo nhân vật.
 
-### Trang bị & Chế tạo chuẩn VNG
-- Hệ thống trang bị **Xanh → Tím → Hoàng Kim / HKMP → Bạch Kim → Vô Song**, kích ẩn Ngũ Hành chuẩn VLTK 1.
+### Trang bị, Bày bán & Chế tạo chuẩn VNG
+- Hệ thống trang bị **Xanh → Tím → Hoàng Kim / HKMP → Bạch Kim → Vô Song**, đồng bộ **Tooltip chi tiết trang bị** căn giữa chuẩn VLTK 1 (hiển thị khoảng `(min - max)`, nhãn **`Max`**, bộ Hoàng Kim và dòng kích hoạt Ngũ Hành tương sinh).
+- **SimBot thành thị & Sạp hàng `RAO BÁN` chuẩn VNG:** Cao thủ đi lại, cưỡi ngựa, ngồi bày bán khắp thành thị với biển hiệu `Sạp của...`, giao diện lưới `6×10` chuẩn kích thước trang bị và tab cài đặt **SimBot** riêng trong `ESC`.
 - Đầy đủ chức năng Thợ Rèn & Thợ Rèn Thần Bí: khảm Huyền Tinh, hút thuộc tính tạo Đồ Tím, nâng cấp Bạch Kim, sửa đồ thường / sửa kỹ.
 
 ### Hoạt động PvE / PvP & Cốt truyện phong phú
@@ -84,6 +85,8 @@ Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước và
 | **`M`** / **`V`** / **`Space`** | Lên-xuống ngựa (`M`) / Ngồi thiền (`V`) / Nhảy Khinh Công (`Space`) |
 | **`Tab`** | Mở Bản Đồ Lớn (click lên bản đồ để tự động chạy tới) |
 | **`Ctrl + H`** | Đổi chế độ PK (Luyện Công / Chiến Đấu / Đồ Sát / Bang Hội) |
+| **`Ctrl + Click`** (sạp hàng) | Mở cửa hàng **`RAO BÁN`** của SimBot trong thành (`ESC` để đóng) |
+| **`` ` ``** | Bật / tắt nhanh Bảng xếp hạng Tống Kim |
 | **`Alt + Click`** (trong F4) | Khóa / mở khóa trang bị chống bán nhầm |
 
 ---
