@@ -1,4 +1,4 @@
-# Võ Lâm Truyền Kỳ I — Offline ARPG (PC & Android)
+﻿# Võ Lâm Truyền Kỳ I — Offline ARPG (PC & Android)
 
 > **Tác giả:** Nguyễn Quốc Bảo - Hội quán võ lâm offline  
 > **Phiên bản hiện tại:** **`v0.4.1`** (PC Portable & Android APK) · **Chế độ chơi:** 100% Offline
@@ -12,8 +12,8 @@ https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
-| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip` | ~1.54 GiB (`1,657,753,587` bytes) | [Tải bản PC Portable v0.4.1 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip) |
-| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.4.1.apk` | ~1.55 GiB (`1,662,770,406` bytes) | [Tải bản Android v0.4.1 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.1.apk) |
+| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip` | ~1.54 GiB (`1,657,767,978` bytes) | [Tải bản PC Portable v0.4.1 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip) |
+| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.4.1.apk` | ~1.55 GiB (`1,662,785,512` bytes) | [Tải bản Android v0.4.1 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.1.apk) |
 
 ### Hướng dẫn cài đặt nhanh
 - **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
@@ -24,8 +24,8 @@ https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
     ```
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
-- `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip`: `282EA99108118B44ADE1176243DD40B95E7C8B34EFA5637A21FDB5A2EEED60BE`
-- `VLTK1-Offline-ARPG-v0.4.1.apk`: `95AEEC07390AE9D0061E2EA9DB87F65D4DBCB24FC51D7706FE3EAEAC117098C0`
+- `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip`: `AF8BC3432F5E1882C053B4B714E76A66DB8B1205C40E8BBDB9650C440AF76878`
+- `VLTK1-Offline-ARPG-v0.4.1.apk`: `3EC3EA945DCF08AACF5986F4FD7C84BE01416641BFA636EF28C5AC3BC95254AE`
 
 ---
 
@@ -47,7 +47,7 @@ Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước và
 ### Thập Đại Môn Phái + Hoa Sơn & Ngũ Hành tương khắc
 - Đầy đủ 10 môn phái kinh điển theo Ngũ Hành (**Kim:** Thiếu Lâm, Thiên Vương · **Mộc:** Đường Môn, Ngũ Độc · **Thủy:** Nga My, Thúy Yên · **Hỏa:** Cái Bang, Thiên Nhẫn · **Thổ:** Võ Đang, Côn Lôn) cùng **Hoa Sơn Phái**.
 - Hệ thống võ công sâu từ chiêu nhập môn, trấn phái **6x**, tuyệt kỹ **9x**, **120**, **Thất Truyền 110**, **Đại Thừa 150 / 180**, kèm kỹ năng **Khinh Công** riêng (không dùng trên ngựa, chặn vật cản chuẩn VLTK 1).
-- Hỗ trợ chọn chế độ **Thường** (tự do giới tính Nam/Nữ các phái) hoặc **Cổ Điển** (giữ nguyên luật giới tính gốc) khi tạo nhân vật.
+- Hỗ trợ chọn chế độ **Thường** (đầy đủ 11 phái, Bạch Kim, Tiêu Dao Tử) hoặc **Cổ Điển 2005** (10 phái nguyên bản, luật giới tính gốc, trang bị giới hạn đến Hoàng Kim Môn Phái) khi tạo nhân vật.
 
 ### Trang bị, Bày bán & Chế tạo chuẩn VNG
 - Hệ thống trang bị **Xanh → Tím → Hoàng Kim / HKMP → Bạch Kim → Vô Song**, đồng bộ **Tooltip chi tiết trang bị** căn giữa chuẩn VLTK 1 (hiển thị khoảng `(min - max)`, nhãn **`Max`**, bộ Hoàng Kim và dòng kích hoạt Ngũ Hành tương sinh).
@@ -62,7 +62,7 @@ Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước và
 - Chuỗi cốt truyện mở rộng **Tiêu Dao Tử Mùa 1 – Mùa 2**, hệ thống **Trùng Sinh 1 – 5**.
 
 ### VLAuto Pro & Huyết Chiến Vạn Kiếp
-- **VLAuto Pro** tích hợp sẵn trong game với 3 chế độ (**Luyện Công / Nhiệm Vụ / PK**), tự lọc đồ, tự cất đồ quý, tự hồi thành sửa/mua thuốc.
+- **VLAuto Pro** tích hợp sẵn trong game với 2 tầng **Nhanh (5 kịch bản 1 chạm: Đánh Tại Chỗ / Luyện Công / Hàng Ngày / Săn Đồ VIP / PK Chiến Trường)** và **Nâng cao (4 mục chi tiết)**, tự lọc đồ, tự cất đồ quý, tự hồi thành sửa/mua thuốc và tự khóa bản đồ trong phụ bản / chiến trường.
 - **Huyết Chiến Vạn Kiếp (Minigame Roguelite):** lối chơi vừa chạy vừa đánh tốc độ cao, chọn kỹ năng nâng cấp theo đợt quái và 0 rủi ro mất đồ/EXP cho nhân vật chính.
 
 ### Đồng bộ nhân vật PC ↔ Android
