@@ -1,31 +1,31 @@
 ﻿# Võ Lâm Truyền Kỳ I — Offline ARPG (PC & Android)
 
 > **Tác giả:** Nguyễn Quốc Bảo - Hội quán võ lâm offline  
-> **Phiên bản hiện tại:** **`v0.4.1`** (PC Portable & Android APK) · **Chế độ chơi:** 100% Offline
+> **Phiên bản hiện tại:** **`v0.4.2`** (PC Portable & Android APK) · **Chế độ chơi:** 100% Offline
 
 ---
 
-## Tải game (Download v0.4.1)
+## Tải game (Download v0.4.2)
 
 👉 **Trang tải chính thức (luôn cập nhật bản mới nhất):**  
 https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
-| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip` | ~1.54 GiB (`1,657,767,978` bytes) | [Tải bản PC Portable v0.4.1 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip) |
-| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.4.1.apk` | ~1.55 GiB (`1,662,785,512` bytes) | [Tải bản Android v0.4.1 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4/VLTK1-Offline-ARPG-v0.4.1.apk) |
+| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip` | ~1.54 GiB (`1,657,779,186` bytes) | [Tải bản PC Portable v0.4.2 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4.2/VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip) |
+| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.4.2.apk` | ~1.55 GiB (`1,662,795,097` bytes) | [Tải bản Android v0.4.2 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4.2/VLTK1-Offline-ARPG-v0.4.2.apk) |
 
 ### Hướng dẫn cài đặt nhanh
-- **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
-- **Trên Android:** Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** (để cài APK và giải nén dữ liệu ở lần mở đầu tiên) → cài `VLTK1-Offline-ARPG-v0.4.1.apk` (cài đè trực tiếp lên v0.4, giữ nguyên nhân vật).
+- **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
+- **Trên Android:** Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** (để cài APK và giải nén dữ liệu ở lần mở đầu tiên) → cài `VLTK1-Offline-ARPG-v0.4.2.apk` (cài đè trực tiếp lên bản v0.4 / v0.4.1, giữ nguyên nhân vật).
   - Nếu cài từ máy tính qua ADB gặp lỗi stream gói lớn 1.5 GB, dùng cờ `--no-streaming`:
     ```powershell
-    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.4.1.apk
+    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.4.2.apk
     ```
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
-- `VLTK1-Offline-ARPG-v0.4.1-PC-Portable.zip`: `AF8BC3432F5E1882C053B4B714E76A66DB8B1205C40E8BBDB9650C440AF76878`
-- `VLTK1-Offline-ARPG-v0.4.1.apk`: `3EC3EA945DCF08AACF5986F4FD7C84BE01416641BFA636EF28C5AC3BC95254AE`
+- `VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip`: `1EB13C94AB2FBFB2F91C1096AC380E060E0E468D0C8D539961DF33D6B2B1A301`
+- `VLTK1-Offline-ARPG-v0.4.2.apk`: `F667E720C2D5EB547A99526503B5C00A201E9D1E077E6A049D9D5A8823FAFB82`
 
 ---
 
@@ -78,6 +78,7 @@ Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước và
 | **Chuột trái** (nhấn / giữ) | Di chuyển, nhặt đồ, tấn công mục tiêu, đối thoại NPC |
 | **Chuột phải** | Xuất chiêu thức tay phải |
 | **`1` – `4`** | Dùng nhanh bình Sinh Lực (`1`), Ngũ Hoa Ngọc Lộ Hoàn (`2`), Thổ Địa Phù (`3`), Nội Lực (`4`) |
+| **`5` – `9`** | 5 ô phím tắt vật phẩm (kéo thả từ Hành Trang `F4` hoặc chuột phải để gán đạo cụ, thuốc, vật phẩm sự kiện) |
 | **`F1`** | Mở **Cẩm Nang Võ Lâm** (wiki & hướng dẫn toàn tập ngay trong game) |
 | **`F3`** / **`F4`** / **`F5`** | Bảng Nhân Vật & Trang Bị / Hành Trang (60 ô) / Kỹ Năng Môn Phái |
 | **`F8`** | Dùng nhanh Tiêu Dao Đan |
