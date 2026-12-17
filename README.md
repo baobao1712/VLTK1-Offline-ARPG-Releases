@@ -16,8 +16,8 @@ https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 | **macOS Apple Silicon (`arm64` Full)** | `VLTK1-Offline-ARPG-v0.6.3-macOS-arm64.dmg` | ~1.82 GiB (`1,956,757,570` bytes) | [Tải macOS arm64 Full v0.6.3 (.dmg)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-macOS-arm64.dmg) |
 | **Android Full (`arm64` + `armv7`)** | `VLTK1-Offline-ARPG-v0.6.3-Full.apk` | ~1.84 GiB (`1,971,316,948` bytes) | [Tải Android Full v0.6.3 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-Full.apk) |
 | **Android Lite (cập nhật nhanh)** | `VLTK1-Offline-ARPG-v0.6.3-Lite.apk` | ~21.93 MiB (`22,994,831` bytes) | [Tải Android Lite v0.6.3 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-Lite.apk) |
-| **iOS / iPadOS Lite (Unsigned IPA)** | `VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa` | ~6.74 MiB (`7,064,239` bytes) | [Tải iOS Lite v0.6.3 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa) |
-| **iOS / iPadOS Full (Unsigned IPA)** | `VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa` | ~1.82 GiB (`1,955,386,383` bytes) | [Tải iOS Full v0.6.3 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa) |
+| **iOS / iPadOS Lite (Unsigned IPA)** | `VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa` | ~6.74 MiB (`7,067,093` bytes) | [Tải iOS Lite v0.6.3 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa) |
+| **iOS / iPadOS Full (Unsigned IPA)** | `VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa` | ~1.82 GiB (`1,955,389,237` bytes) | [Tải iOS Full v0.6.3 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa) |
 
 ### Hướng dẫn cài đặt nhanh
 - **Trên Windows PC (Windows 10/11 64-bit):**
@@ -37,17 +37,18 @@ https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
     ```powershell
     adb install --no-streaming -r VLTK1-Offline-ARPG-v0.6.3-Full.apk
     ```
-- **Trên iOS / iPadOS (iPhone & iPad, iOS 15.0+):**
-  - **Khuyên dùng `iOS-Lite.ipa` (~6.7 MB):** Cài nhanh qua **Sideloadly / AltStore / SideStore / TrollStore**, sau đó mở game sẽ tự tải 3 gói `.pak` từ GitHub (có lưu tiến độ resume & kiểm tra SHA-256).
+- **Trên iOS / iPadOS (iPhone, iPhone gập & iPad, iOS 15.0+):**
+  - **Khuyên dùng `iOS-Lite.ipa` (~6.74 MB):** Cài nhanh qua **Sideloadly / AltStore / SideStore / TrollStore**, sau đó mở game sẽ tự tải 3 gói `.pak` từ GitHub (có lưu tiến độ resume & kiểm tra SHA-256).
   - **`iOS-Full.ipa` (~1.82 GB):** Đóng sẵn toàn bộ `.pak` bên trong app (không cần mạng lần đầu, phù hợp **TrollStore** hoặc cài qua cáp USB bằng **Sideloadly**).
+  - Hỗ trợ giao diện **Foldable / 4:3** riêng khi mở máy gập hoặc chơi trên iPad (tự nới zoom `0.90×`, nâng Joystick/Chiêu thức vừa 2 ngón cái, né vạch nếp gấp và mở **F3 + F4 song song**).
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
 - `VLTK1-Offline-ARPG-v0.6.3-PC-Portable.zip`: `fd329d24601c68eb4c9976756626dd6cae6d8b64f96eae4ee9173b8f7cc5ad96`
 - `VLTK1-Offline-ARPG-v0.6.3-macOS-arm64.dmg`: `82a89375990bc175f3af9e2c44b3ee5edaff97cb6c41ca32fe85e99ea521110c`
 - `VLTK1-Offline-ARPG-v0.6.3-Full.apk`: `8f35b6bdf9e7e46ced971cbd29071f42cf09c6d83b8f25e0b29aff0d9eaffb62`
 - `VLTK1-Offline-ARPG-v0.6.3-Lite.apk`: `6dcf66cec1d869a9177a1648317138ef3e3ffae92272107131d91008272a0e7a`
-- `VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa`: `98fae59419762b638d3306f099073c15f1c716ae23560eeb863ed27d820d2a68`
-- `VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa`: `f2d2980b9cbcc22cafcc7fbf78f0103006a22e51fd7cc4796bed6dcfef2eb92a`
+- `VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa`: `19a018c3d543e7b28af7833acfd9a35eaf7d5739f5b4c796a29cc29e12188c29`
+- `VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa`: `66cb488b5e499c0b8feb7b48c42a824108074bdf08b89dde92092a6614d0cad1`
 
 ---
 
