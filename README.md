@@ -1,77 +1,95 @@
-﻿# Võ Lâm Truyền Kỳ I — Offline ARPG (PC & Android)
+# Võ Lâm Truyền Kỳ I — Offline ARPG (Windows · macOS · Android · iOS)
 
 > **Tác giả:** Nguyễn Quốc Bảo - Hội quán võ lâm offline  
-> **Phiên bản hiện tại:** **`v0.4.2`** (PC Portable & Android APK) · **Chế độ chơi:** 100% Offline
+> **Phiên bản hiện tại:** **`v0.6.3`** (Windows PC Portable · macOS Apple Silicon · Android Full/Lite · iOS/iPadOS Unsigned IPA) · **Chế độ chơi:** 100% Offline (+ Multi-Acc & Đồng bộ Save qua mạng LAN)
 
 ---
 
-## Tải game (Download v0.4.2)
+## Tải game (Download v0.6.3)
 
 👉 **Trang tải chính thức (luôn cập nhật bản mới nhất):**  
 https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
-| **PC Windows (Portable)** | `VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip` | ~1.54 GiB (`1,657,779,186` bytes) | [Tải bản PC Portable v0.4.2 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4.2/VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip) |
-| **Android (`arm64-v8a`)** | `VLTK1-Offline-ARPG-v0.4.2.apk` | ~1.55 GiB (`1,662,795,097` bytes) | [Tải bản Android v0.4.2 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.4.2/VLTK1-Offline-ARPG-v0.4.2.apk) |
+| **Windows PC (Portable Full)** | `VLTK1-Offline-ARPG-v0.6.3-PC-Portable.zip` | ~1.82 GiB (`1,956,479,213` bytes) | [Tải PC Portable Full v0.6.3 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-PC-Portable.zip) |
+| **macOS Apple Silicon (`arm64` Full)** | `VLTK1-Offline-ARPG-v0.6.3-macOS-arm64.dmg` | ~1.82 GiB (`1,956,757,570` bytes) | [Tải macOS arm64 Full v0.6.3 (.dmg)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-macOS-arm64.dmg) |
+| **Android Full (`arm64` + `armv7`)** | `VLTK1-Offline-ARPG-v0.6.3-Full.apk` | ~1.84 GiB (`1,971,316,948` bytes) | [Tải Android Full v0.6.3 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-Full.apk) |
+| **Android Lite (cập nhật nhanh)** | `VLTK1-Offline-ARPG-v0.6.3-Lite.apk` | ~21.93 MiB (`22,994,831` bytes) | [Tải Android Lite v0.6.3 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-Lite.apk) |
+| **iOS / iPadOS Lite (Unsigned IPA)** | `VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa` | ~6.74 MiB (`7,064,239` bytes) | [Tải iOS Lite v0.6.3 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa) |
+| **iOS / iPadOS Full (Unsigned IPA)** | `VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa` | ~1.82 GiB (`1,955,386,383` bytes) | [Tải iOS Full v0.6.3 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v0.6.3/VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa) |
 
 ### Hướng dẫn cài đặt nhanh
-- **Trên PC (Windows 10/11 64-bit):** Tải `VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip` → giải nén toàn bộ ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
-- **Trên Android:** Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** (để cài APK và giải nén dữ liệu ở lần mở đầu tiên) → cài `VLTK1-Offline-ARPG-v0.4.2.apk` (cài đè trực tiếp lên bản v0.4 / v0.4.1, giữ nguyên nhân vật).
-  - Nếu cài từ máy tính qua ADB gặp lỗi stream gói lớn 1.5 GB, dùng cờ `--no-streaming`:
-    ```powershell
-    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.4.2.apk
+- **Trên Windows PC (Windows 10/11 64-bit):**
+  - Cài mới: Tải `VLTK1-Offline-ARPG-v0.6.3-PC-Portable.zip` → giải nén ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe` để chơi ngay (không cần cài Server hay VMware).
+  - Đang chơi `v0.6.0–v0.6.2`: Bấm **Kiểm Tra Cập Nhật** ngay trong game để tự tải bản mới (không mất nhân vật).
+- **Trên macOS (Apple Silicon M1/M2/M3/M4, macOS 11.0+):**
+  - Mở `VLTK1-Offline-ARPG-v0.6.3-macOS-arm64.dmg` → kéo **`VLTK1-Offline-ARPG.app`** vào thư mục **Applications** (đã tích hợp sẵn toàn bộ 3 gói `.pak` tối ưu).
+  - Vì ứng dụng chưa ký chứng chỉ Apple Developer trả phí, nếu macOS báo *"is damaged / can't be opened"*, mở **Terminal** chạy 1 lệnh duy nhất:
+    ```bash
+    xattr -cr "/Applications/VLTK1-Offline-ARPG.app"
     ```
+  - Nhân vật (save) được lưu an toàn tại `~/Library/Application Support/com.vltk1.offline.arpg/saves`.
+- **Trên Android (Android 7.0+):**
+  - Cài mới: Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** → cài **`VLTK1-Offline-ARPG-v0.6.3-Full.apk`**.
+  - Máy đã cài bản cũ (`v0.6.0–v0.6.2`): Cài đè **`VLTK1-Offline-ARPG-v0.6.3-Lite.apk`** (~22 MB, giữ nguyên nhân vật) rồi bấm cập nhật dữ liệu `.pak` ngay trong game.
+  - Nếu cài qua ADB gặp lỗi stream gói lớn 1.8 GB, dùng cờ `--no-streaming`:
+    ```powershell
+    adb install --no-streaming -r VLTK1-Offline-ARPG-v0.6.3-Full.apk
+    ```
+- **Trên iOS / iPadOS (iPhone & iPad, iOS 15.0+):**
+  - **Khuyên dùng `iOS-Lite.ipa` (~6.7 MB):** Cài nhanh qua **Sideloadly / AltStore / SideStore / TrollStore**, sau đó mở game sẽ tự tải 3 gói `.pak` từ GitHub (có lưu tiến độ resume & kiểm tra SHA-256).
+  - **`iOS-Full.ipa` (~1.82 GB):** Đóng sẵn toàn bộ `.pak` bên trong app (không cần mạng lần đầu, phù hợp **TrollStore** hoặc cài qua cáp USB bằng **Sideloadly**).
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
-- `VLTK1-Offline-ARPG-v0.4.2-PC-Portable.zip`: `1EB13C94AB2FBFB2F91C1096AC380E060E0E468D0C8D539961DF33D6B2B1A301`
-- `VLTK1-Offline-ARPG-v0.4.2.apk`: `F667E720C2D5EB547A99526503B5C00A201E9D1E077E6A049D9D5A8823FAFB82`
+- `VLTK1-Offline-ARPG-v0.6.3-PC-Portable.zip`: `fd329d24601c68eb4c9976756626dd6cae6d8b64f96eae4ee9173b8f7cc5ad96`
+- `VLTK1-Offline-ARPG-v0.6.3-macOS-arm64.dmg`: `82a89375990bc175f3af9e2c44b3ee5edaff97cb6c41ca32fe85e99ea521110c`
+- `VLTK1-Offline-ARPG-v0.6.3-Full.apk`: `8f35b6bdf9e7e46ced971cbd29071f42cf09c6d83b8f25e0b29aff0d9eaffb62`
+- `VLTK1-Offline-ARPG-v0.6.3-Lite.apk`: `6dcf66cec1d869a9177a1648317138ef3e3ffae92272107131d91008272a0e7a`
+- `VLTK1-Offline-ARPG-v0.6.3-iOS-Lite.ipa`: `98fae59419762b638d3306f099073c15f1c716ae23560eeb863ed27d820d2a68`
+- `VLTK1-Offline-ARPG-v0.6.3-iOS-Full.ipa`: `f2d2980b9cbcc22cafcc7fbf78f0103006a22e51fd7cc4796bed6dcfef2eb92a`
 
 ---
 
 ## 1. Giới thiệu chung
 
-**Võ Lâm Truyền Kỳ I — Offline ARPG** tái hiện trọn vẹn thế giới kiếm hiệp kinh điển thời kỳ **Công Thành Chiến – Hoàng Kim Môn Phái**, được xây dựng hoàn toàn độc lập để trải nghiệm **100% Offline** trên cả **PC (Windows)** và **điện thoại Android**.
+**Võ Lâm Truyền Kỳ I — Offline ARPG** tái hiện trọn vẹn thế giới kiếm hiệp kinh điển thời kỳ **Công Thành Chiến – Hoàng Kim Môn Phái**, được xây dựng hoàn toàn độc lập để trải nghiệm **100% Offline** trên cả **Windows PC**, **macOS (Apple Silicon)**, **Android** và **iOS / iPadOS**.
 
-Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước vào giang hồ ngay — **không cần Internet, không cần cài Server JX1 hay máy ảo VMware**, nhưng vẫn giữ được không khí sôi động nhờ hệ thống **SimBot (NPC giả lập người chơi)** sát cánh và đối kháng cùng bạn trong chiến trường Tống Kim, Liên Đấu và săn Boss.
+Chỉ cần giải nén / cài đặt là có thể bước vào giang hồ ngay — **không cần Internet, không cần cài Server JX1 hay máy ảo VMware**, nhưng vẫn giữ được không khí sôi động nhờ hệ thống **SimBot (NPC giả lập người chơi)** bày bán, trò chuyện Kênh Thế Giới và sát cánh / đối kháng cùng bạn trong chiến trường Tống Kim, Liên Đấu và săn Boss.
 
 ---
 
 ## 2. Tính năng nổi bật
 
-### Đồ họa 2.5D Isometric & Hệ thống âm thanh gốc hoàn chỉnh
-- Dựng trực tiếp bản đồ 2.5D Isometric từ tài nguyên gốc, nhân vật 8 hướng (hiển thị đầy đủ áo, nón, vũ khí, ngựa), hiệu ứng chiêu thức nhiều tầng.
-- **Hệ thống âm thanh gốc đầy đủ:** Trọn bộ **28 bản nhạc nền MP3** theo từng thành thị, tân thủ thôn, môn phái, hang động, màn đăng nhập và hoạt động (Tống Kim, Liên Đấu, Huyết Chiến, Boss Ba Lăng) cùng kho **SFX** chiến đấu, bước chân/vó ngựa, Khinh Công, rơi/nhặt/mặc đồ, rèn, thăng cấp và giao diện.
-- Tối ưu stream tài nguyên theo vùng quanh nhân vật, có nhiều mức đồ họa và chế độ treo máy tiết kiệm tài nguyên.
+### Đồ họa 2.5D Isometric mượt 120 FPS & Hệ thống âm thanh gốc
+- Dựng trực tiếp bản đồ 2.5D Isometric từ tài nguyên `.pak` đã sắp xếp liền mạch (chuyển map siêu nhanh ngay cả trên ổ HDD), nhân vật 8 hướng, hiệu ứng chiêu thức nhiều tầng (đủ tầng 2/3 trên cả 11 môn phái).
+- **Hệ thống âm thanh gốc đầy đủ:** Trọn bộ **28 bản nhạc nền MP3** theo từng thành thị, tân thủ thôn, môn phái, hang động, màn đăng nhập và hoạt động cùng kho **SFX** chiến đấu, vó ngựa, Khinh Công, rơi/nhặt/mặc đồ, rèn, thăng cấp và giao diện.
+- Hỗ trợ **Multi-Acc (tới 8 cửa sổ trên PC/macOS)** kéo xe tổ đội, đồng bộ vòng sáng / hồi máu / Boss Hoàng Kim, và chế độ **Mobile HUD** tối ưu màn hình cảm ứng trên Android & iOS.
 
-### Thập Đại Môn Phái + Hoa Sơn & Ngũ Hành tương khắc
-- Đầy đủ 10 môn phái kinh điển theo Ngũ Hành (**Kim:** Thiếu Lâm, Thiên Vương · **Mộc:** Đường Môn, Ngũ Độc · **Thủy:** Nga My, Thúy Yên · **Hỏa:** Cái Bang, Thiên Nhẫn · **Thổ:** Võ Đang, Côn Lôn) cùng **Hoa Sơn Phái**.
-- Hệ thống võ công sâu từ chiêu nhập môn, trấn phái **6x**, tuyệt kỹ **9x**, **120**, **Thất Truyền 110**, **Đại Thừa 150 / 180**, kèm kỹ năng **Khinh Công** riêng (không dùng trên ngựa, chặn vật cản chuẩn VLTK 1).
+### Thập Đại Môn Phái + Hoa Sơn chuẩn VNG & Ngũ Hành tương khắc
+- Đầy đủ 10 môn phái kinh điển theo Ngũ Hành (**Kim:** Thiếu Lâm, Thiên Vương · **Mộc:** Đường Môn, Ngũ Độc · **Thủy:** Nga My, Thúy Yên · **Hỏa:** Cái Bang, Thiên Nhẫn · **Thổ:** Võ Đang, Côn Lôn) cùng **Hoa Sơn Phái chuẩn VNG (23 chiêu Kiếm Tông & Khí Tông)**.
+- Hệ thống võ công sâu từ chiêu nhập môn, trấn phái **6x**, tuyệt kỹ **9x**, **120**, **Thất Truyền 110**, **Đại Thừa 150 / 180**, cơ chế lưu vòng sáng (Aura) chuẩn JX1 (`Phật Tâm Từ Hữu 8s`, aura khác `1.5s`), kèm kỹ năng **Khinh Công** riêng.
 - Hỗ trợ chọn chế độ **Thường** (đầy đủ 11 phái, Bạch Kim, Tiêu Dao Tử) hoặc **Cổ Điển 2005** (10 phái nguyên bản, luật giới tính gốc, trang bị giới hạn đến Hoàng Kim Môn Phái) khi tạo nhân vật.
 
-### Trang bị, Bày bán & Chế tạo chuẩn VNG
-- Hệ thống trang bị **Xanh → Tím → Hoàng Kim / HKMP → Bạch Kim → Vô Song**, đồng bộ **Tooltip chi tiết trang bị** căn giữa chuẩn VLTK 1 (hiển thị khoảng `(min - max)`, nhãn **`Max`**, bộ Hoàng Kim và dòng kích hoạt Ngũ Hành tương sinh).
-- **SimBot thành thị & Sạp hàng `RAO BÁN` chuẩn VNG:** Cao thủ đi lại, cưỡi ngựa, ngồi bày bán khắp thành thị với biển hiệu `Sạp của...`, giao diện lưới `6×10` chuẩn kích thước trang bị và tab cài đặt **SimBot** riêng trong `ESC`.
-- Đầy đủ chức năng Thợ Rèn & Thợ Rèn Thần Bí: khảm Huyền Tinh, hút thuộc tính tạo Đồ Tím, nâng cấp Bạch Kim, sửa đồ thường / sửa kỹ.
+### Drop đồ chuẩn CTC, 55 Chiến Mã, Trang bị Hoàng Kim & Bày bán
+- **Cơ chế rơi đồ chuẩn VLTK 1 (CTC 2005–2008):** Quái Xanh nổ 9–16 món, Boss Sát Thủ nổ 8 món (+ Sát Thủ Lệnh), Boss Hoàng Kim nổ 24 món; bổ sung **Thiên Sơn Bảo Lộ** & **Quế Hoa Tửu** (+May Mắn) trong Kỳ Trân Các.
+- **Trọn bộ 55 Chiến Mã VNG** (đầy đủ tới **Lưu Tinh**, hiệu ứng chân **Hãn Huyết Long Câu**), **Bộ Động Sát** (`+May Mắn`), **Bộ Hồng Ảnh** (`+EXP`), và trọn bộ **1.838 icon trang bị Hoàng Kim** (`Thương Lang → Đằng Long`).
+- Hệ thống trang bị **Xanh → Tím → Hoàng Kim / HKMP → Bạch Kim → Vô Song**, đồng bộ giao diện Shop NPC kiểu sạp SimBot có cuộn trang, **SimBot thành thị & Sạp hàng `RAO BÁN`**, và đầy đủ chức năng Thợ Rèn / Thợ Rèn Thần Bí.
 
 ### Hoạt động PvE / PvP & Cốt truyện phong phú
-- **Tống Kim 3 cấp (Sơ/Trung/Cao):** có tổ đội SimBot hỗ trợ + bot phe địch tự scale cân bằng theo sức mạnh nhân vật.
-- **Võ Lâm Liên Đấu** với dàn SimBot môn phái cân bằng thực lực.
-- **11 Sự Kiện Theo Mùa trọn năm** (tự động theo dương lịch & Lịch Âm VN cho Tết Nguyên Đán/Trung Thu, kèm 5 hiệu ứng thời tiết) & **88 Nhiệm Vụ Môn Phái chuẩn VNG** (11 phái, 180 bước, Trùng Phản Sư Môn).
-- **28 Boss Hoàng Kim**, **Nhiệm Vụ Dã Tẩu** (6 loại), **Vượt Ải (Nhiếp Thí Trần)**, **Phong Lăng Độ**, **Nhiệm Vụ Hoàng Kim & Sát Thủ**.
-- Chuỗi cốt truyện mở rộng **Tiêu Dao Tử Mùa 1 – Mùa 2**, hệ thống **Trùng Sinh 1 – 5**.
+- **Tống Kim 3 cấp (Sơ/Trung/Cao)**, **Võ Lâm Liên Đấu**, **11 Sự Kiện Theo Mùa trọn năm**, **88 Nhiệm Vụ Môn Phái chuẩn VNG**.
+- **33 Boss Hoàng Kim**, **Nhiệm Vụ Dã Tẩu** (6 loại), **Vượt Ải (Nhiếp Thí Trần + Mật Phòng Ải 30)**, **Phong Lăng Độ** (3 bến), **Nhiệm Vụ Hoàng Kim & Sát Thủ**, **Tiêu Dao Tử Mùa 1 – Mùa 2**, hệ thống **Trùng Sinh 1 – 5**.
 
 ### VLAuto Pro & Huyết Chiến Vạn Kiếp
-- **VLAuto Pro** tích hợp sẵn trong game với 2 tầng **Nhanh (5 kịch bản 1 chạm: Đánh Tại Chỗ / Luyện Công / Hàng Ngày / Săn Đồ VIP / PK Chiến Trường)** và **Nâng cao (4 mục chi tiết)**, tự lọc đồ, tự cất đồ quý, tự hồi thành sửa/mua thuốc và tự khóa bản đồ trong phụ bản / chiến trường.
-- **Huyết Chiến Vạn Kiếp (Minigame Roguelite):** lối chơi vừa chạy vừa đánh tốc độ cao, chọn kỹ năng nâng cấp theo đợt quái và 0 rủi ro mất đồ/EXP cho nhân vật chính.
+- **VLAuto Pro** tích hợp sẵn với 2 tầng **Nhanh** và **Nâng cao**, tự lọc/nhặt đồ từ xa, tự cất đồ quý, tự hồi thành sửa/mua thuốc, kéo xe tổ đội Multi-Acc.
+- **Huyết Chiến Vạn Kiếp (Minigame Roguelite):** Tốc độ cao, tự động lưu checkpoint mỗi 15 giây để tiếp tục trận cũ nếu thoát giữa chừng, 0 rủi ro mất đồ/EXP cho nhân vật chính.
 
-### Đồng bộ nhân vật PC ↔ Android
-- Hỗ trợ **đồng bộ save qua mạng LAN** (PC làm Host, điện thoại quét IP & đồng bộ trực tiếp ở màn chọn nhân vật — tự giữ bản save mới nhất).
-- Hỗ trợ **Xuất / Chia sẻ / Nhập file `.vltkx`** tiện chuyển save giữa PC và điện thoại qua nhắn tin hoặc cloud.
+### Đồng bộ nhân vật đa nền tảng (Windows ↔ macOS ↔ Android ↔ iOS)
+- Hỗ trợ **đồng bộ save qua mạng LAN** (tự giữ bản save mới nhất) và **Xuất / Nhập file `.vltkx`** chuyển nhân vật dễ dàng giữa mọi thiết bị.
 
 ---
 
-## 3. Phím tắt cơ bản (Bản PC)
+## 3. Phím tắt cơ bản (PC / macOS)
 
 | Phím / Thao tác | Chức năng |
 |---|---|
@@ -96,7 +114,7 @@ Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước và
 ## 4. Gợi ý nhanh cho người chơi mới
 
 1. **Lv.1 – Lv.10:** Đánh quái quanh Tân Thủ Thôn, nhận quà hỗ trợ theo cấp tại **Thần Tiên Tỷ Tỷ** (Ba Lăng Huyện).
-2. **Đạt Lv.10:** Gặp **Đệ Tử Tiếp Dẫn** tại thôn/thành để gia nhập 1 trong các môn phái phù hợp Ngũ Hành và nhận vũ khí tân thủ.
+2. **Đạt Lv.10:** Gặp **Đệ Tử Tiếp Dẫn** tại thôn/thành để gia nhập 1 trong 11 môn phái phù hợp Ngũ Hành và nhận vũ khí tân thủ.
 3. **Bấm `F1` bất cứ lúc nào** để mở **Cẩm Nang Võ Lâm** ngay trong game — có sẵn lộ trình từ Lv.1 đến Trùng Sinh 5, bảng kích ẩn Ngũ Hành, công thức chế đồ và hướng dẫn từng hoạt động.
 
 ---
@@ -105,6 +123,6 @@ Chỉ cần giải nén (PC) hoặc cài APK (Android) là có thể bước và
 
 - **Tài nguyên & cơ chế lõi:** Client Võ Lâm Truyền Kỳ I (`Client VLTK HKMP`), JX1 Linux Server (`server1`), bản mod **Tiêu Dao Tử (TDT Ver3.3)**, bản đồ **VLBS13 / CityMaps**, tham chiếu giao diện cảm ứng từ cộng đồng **VLTK Mobile / Kiếm Hiệp Tình**.
 - **Tài liệu & Wiki cộng đồng:** `wiki.jxweb.online`, `jxdocs.com` và kho lưu trữ `github.com/jxoffline/wiki-beta`.
-- **Công nghệ:** `Tauri v2` · `Rust` · `TypeScript` · `HTML5 Canvas` · `Android NDK (arm64-v8a)`.
+- **Công nghệ:** `Tauri v2` · `Rust` · `TypeScript` · `HTML5 Canvas` · `Android NDK (arm64-v8a / armeabi-v7a)` · `Xcode (macOS arm64 / iOS arm64)`.
 
 > *Lưu ý: Đây là dự án phi thương mại mang tính nghiên cứu kỹ thuật và hoài niệm cộng đồng do **Nguyễn Quốc Bảo - Hội quán võ lâm offline** thực hiện. Toàn bộ hình ảnh, âm thanh và thiết kế nguyên bản của Võ Lâm Truyền Kỳ thuộc bản quyền của Kingsoft / VNG.*
