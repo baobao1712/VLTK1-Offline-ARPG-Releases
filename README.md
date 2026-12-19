@@ -1,6 +1,6 @@
 # Võ Lâm Truyền Kỳ I — Offline ARPG (Windows 10/11 · Windows 7 · macOS · Android · iOS)
 
-> **Tác giả:** Nguyễn Quốc Bảo - Hội quán võ lâm offline  
+> **Tác giả:** Nguyễn Quốc Bảo  
 > **Phiên bản hiện tại:** **`v0.7.1`** (Windows 10/11 Portable · Windows 7 Native · macOS Apple Silicon · Android Full/Lite · iOS/iPadOS Unsigned IPA) · **Chế độ chơi:** 100% Offline (+ Multi-Acc & Đồng bộ Save qua mạng LAN)
 
 ---
@@ -136,4 +136,4 @@ Chỉ cần giải nén / cài đặt là có thể bước vào giang hồ ngay
 - **Tài liệu & Wiki cộng đồng:** `wiki.jxweb.online`, `jxdocs.com` và kho lưu trữ `github.com/jxoffline/wiki-beta`.
 - **Công nghệ:** `Tauri v2` · `Rust` (kèm bản cầu nối tĩnh Rust 1.77 cho Windows 7) · `TypeScript` · `HTML5 Canvas` · `Android NDK (arm64-v8a)` · `Xcode (macOS arm64 / iOS arm64)`.
 
-> *Lưu ý: Đây là dự án phi thương mại mang tính nghiên cứu kỹ thuật và hoài niệm cộng đồng do **Nguyễn Quốc Bảo - Hội quán võ lâm offline** thực hiện. Toàn bộ hình ảnh, âm thanh và thiết kế nguyên bản của Võ Lâm Truyền Kỳ thuộc bản quyền của Kingsoft / VNG.*
+> *Lưu ý: Đây là dự án phi thương mại mang tính nghiên cứu kỹ thuật và hoài niệm cộng đồng do **Nguyễn Quốc Bảo** thực hiện. Toàn bộ hình ảnh, âm thanh và thiết kế nguyên bản của Võ Lâm Truyền Kỳ thuộc bản quyền của Kingsoft / VNG.*
