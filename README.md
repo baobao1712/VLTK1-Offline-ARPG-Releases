@@ -1,7 +1,7 @@
 # Võ Lâm Truyền Kỳ I — Offline ARPG (Windows 10/11 · macOS · Android · iOS)
 
 > **Tác giả:** Nguyễn Quốc Bảo - Hội quán võ lâm offline  
-> **Phiên bản mới nhất:** **`v1.0.1` (Bản Vá Nóng · Hotfix)** (Windows 10/11 Portable · macOS Apple Silicon · Android · iOS/iPadOS Unsigned IPA) · **Chế độ chơi:** 100% Offline (+ Chơi LAN Co-op / PvP, Multi-Acc & Đồng bộ Save đa nền tảng)
+> **Phiên bản mới nhất:** **`v1.0.2` (Bản Vá Trọng Yếu · Sửa AFK, Cân Bằng Quái Toàn Map, Tải PAK, Chống Save-Scum & 31 Feedback)** (Windows 10/11 Portable · macOS Apple Silicon · Android · iOS/iPadOS Unsigned IPA) · **Chế độ chơi:** 100% Offline (+ Chơi LAN Co-op / PvP, Multi-Acc & Đồng bộ Save đa nền tảng)
 
 > **Lưu ý quan trọng về `v1.0.0` (`SV-A` / Clean-Slate):** Nhánh **`v1.0.0`** là bản khởi đầu mới hoàn toàn, tách biệt lưu trữ (**`saves_v1/`**, **`.vltk_seal_v1/`**, định dạng **`VLTK1SV4`** / **`VLTK1XF3`** / **`VLTK1CM2`**, giao thức **LAN v2**) và kênh tự cập nhật riêng (**`latest_v1.json`**). Người chơi ở `v0.9.5` trở về trước sẽ **không** bị tự đẩy cập nhật lên `v1.0.0`; save cũ vẫn an toàn nguyên vẹn trong `saves/`. Bản `v1.0.0` đi kèm **`vltk_update1.pak`** mới.
 
@@ -14,20 +14,20 @@
 👉 **Trang tải chính thức (luôn cập nhật bản mới nhất):**  
 https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/latest
 
-### Bản cập nhật mới nhất — `v1.0.1` (Hotfix trên nhánh Clean-Slate `v1.0.x`)
+### Bản cập nhật mới nhất — `v1.0.2` (Sửa lỗi trọng yếu & tối ưu toàn diện trên nhánh `v1.0.x`)
 
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
-| **Windows 10/11 (Portable Lite)** | `VLTK1-Offline-ARPG-v1.0.1-Windows-Portable-Lite.zip` | ~217.77 MiB (`228,353,081` bytes) | [Tải Windows Lite v1.0.1 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.1/VLTK1-Offline-ARPG-v1.0.1-Windows-Portable-Lite.zip) |
-| **Windows 10/11 (Tệp chạy rời)** | `VLTK1-Offline-ARPG.exe` | ~34.05 MiB (`35,708,416` bytes) | [Tải VLTK1-Offline-ARPG.exe v1.0.1](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.1/VLTK1-Offline-ARPG.exe) |
-| **macOS Apple Silicon (`arm64` Lite)** | `VLTK1-Offline-ARPG-v1.0.1-macOS-arm64-Lite.dmg` | ~25.29 MiB (`26,516,791` bytes) | [Tải macOS arm64 Lite v1.0.1 (.dmg)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.1/VLTK1-Offline-ARPG-v1.0.1-macOS-arm64-Lite.dmg) |
-| **Android Lite (`arm64-v8a` / `armeabi-v7a`)** | `VLTK1-Offline-ARPG-v1.0.1-Android-Lite.apk` | ~61.87 MiB (`64,874,745` bytes) | [Tải Android Lite v1.0.1 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.1/VLTK1-Offline-ARPG-v1.0.1-Android-Lite.apk) |
-| **iOS / iPadOS Lite (Unsigned IPA)** | `VLTK1-Offline-ARPG-v1.0.1-iOS-Lite.ipa` | ~24.23 MiB (`25,405,530` bytes) | [Tải iOS Lite v1.0.1 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.1/VLTK1-Offline-ARPG-v1.0.1-iOS-Lite.ipa) |
+| **Windows 10/11 (Portable Lite)** | `VLTK1-Offline-ARPG-v1.0.2-Windows-Portable-Lite.zip` | ~214.20 MiB (`224,599,826` bytes) | [Tải Windows Lite v1.0.2 (.zip)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.2/VLTK1-Offline-ARPG-v1.0.2-Windows-Portable-Lite.zip) |
+| **Windows 10/11 (Tệp chạy rời)** | `VLTK1-Offline-ARPG.exe` | ~30.45 MiB (`31,926,784` bytes) | [Tải VLTK1-Offline-ARPG.exe v1.0.2](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.2/VLTK1-Offline-ARPG.exe) |
+| **macOS Apple Silicon (`arm64` Lite)** | `VLTK1-Offline-ARPG-v1.0.2-macOS-arm64-Lite.dmg` | ~21.62 MiB (`22,674,520` bytes) | [Tải macOS arm64 Lite v1.0.2 (.dmg)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.2/VLTK1-Offline-ARPG-v1.0.2-macOS-arm64-Lite.dmg) |
+| **Android Lite (`arm64-v8a` / `armeabi-v7a`)** | `VLTK1-Offline-ARPG-v1.0.2-Android-Lite.apk` | ~54.50 MiB (`57,146,412` bytes) | [Tải Android Lite v1.0.2 (.apk)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.2/VLTK1-Offline-ARPG-v1.0.2-Android-Lite.apk) |
+| **iOS / iPadOS Lite (Unsigned IPA)** | `VLTK1-Offline-ARPG-v1.0.2-iOS-Lite.ipa` | ~20.62 MiB (`21,626,202` bytes) | [Tải iOS Lite v1.0.2 (.ipa)](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.2/VLTK1-Offline-ARPG-v1.0.2-iOS-Lite.ipa) |
 | **Gói dữ liệu cập nhật rời** | `vltk_update1.pak` | ~192.70 MiB (`202,058,999` bytes) | [Tải vltk_update1.pak v1.0.0](https://github.com/baobao1712/VLTK1-Offline-ARPG-Releases/releases/download/v1.0.0/vltk_update1.pak) |
 
 ### Gói cài mới trọn bộ `.pak` — `v0.8.8` (Full)
 
-Dành cho người cài lần đầu muốn có sẵn toàn bộ gói dữ liệu `.pak` offline (sau khi cài xong, mở game bấm **Kiểm Tra Cập Nhật** hoặc chép đè bản Lite `v1.0.1` ở trên để lên bản mới nhất):
+Dành cho người cài lần đầu muốn có sẵn toàn bộ gói dữ liệu `.pak` offline (sau khi cài xong, mở game bấm **Kiểm Tra Cập Nhật** hoặc chép đè bản Lite `v1.0.2` ở trên để lên bản mới nhất):
 
 | Nền tảng | Tệp tải về | Kích thước | Link tải trực tiếp |
 |---|---|---|---|
@@ -38,34 +38,34 @@ Dành cho người cài lần đầu muốn có sẵn toàn bộ gói dữ liệ
 
 ### Hướng dẫn cài đặt nhanh
 - **Trên Windows 10/11 (64-bit):**
-  - Cài mới: Tải `VLTK1-Offline-ARPG-v0.8.8-Windows-Portable-Full.zip` → giải nén ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe`, rồi bấm **Kiểm Tra Cập Nhật** trong game (hoặc chép đè `VLTK1-Offline-ARPG-v1.0.1-Windows-Portable-Lite.zip` (đã gồm sẵn `data/vltk_update1.pak`)) để lên bản mới nhất — **không cần cài Server hay VMware**.
+  - Cài mới: Tải `VLTK1-Offline-ARPG-v0.8.8-Windows-Portable-Full.zip` → giải nén ra 1 thư mục → chạy `VLTK1-Offline-ARPG.exe`, rồi bấm **Kiểm Tra Cập Nhật** trong game (hoặc chép đè `VLTK1-Offline-ARPG-v1.0.2-Windows-Portable-Lite.zip` (đã gồm sẵn `data/vltk_update1.pak`)) để lên bản mới nhất — **không cần cài Server hay VMware**.
   - Chơi mới trên `v1.0.0`: Giải nén `Windows-Portable-Lite.zip` vào thư mục game (đã kèm sẵn `data/vltk_update1.pak` mới). Từ `v1.0.0` trở đi, game dùng thư mục **`saves_v1`** & **`.vltk_seal_v1`** và tự kiểm tra cập nhật qua **`latest_v1.json`** (không ảnh hưởng `saves/` của bản cũ `<= v0.9.5`).
 - **Trên macOS (Apple Silicon M1/M2/M3/M4, macOS 11.0+):**
-  - Cài mới: Mở `VLTK1-Offline-ARPG-v0.8.8-macOS-arm64.dmg` (Full) → kéo **`VLTK1-Offline-ARPG.app`** vào thư mục **Applications**, hoặc cài trực tiếp bản **`macOS-arm64-Lite.dmg`** (`v1.0.1`) để tự tải dữ liệu `.pak` lần đầu.
+  - Cài mới: Mở `VLTK1-Offline-ARPG-v0.8.8-macOS-arm64.dmg` (Full) → kéo **`VLTK1-Offline-ARPG.app`** vào thư mục **Applications**, hoặc cài trực tiếp bản **`macOS-arm64-Lite.dmg`** (`v1.0.2`) để tự tải dữ liệu `.pak` lần đầu.
   - Vì ứng dụng chưa ký chứng chỉ Apple Developer trả phí, nếu macOS báo *"is damaged / can't be opened"*, mở **Terminal** chạy 1 lệnh duy nhất:
     ```bash
     xattr -cr "/Applications/VLTK1-Offline-ARPG.app"
     ```
   - Nhân vật (save) của `v1.0.0` được lưu an toàn tại `~/Library/Application Support/com.vltk1.offline.arpg/saves_v1` (save bản cũ `<= v0.9.5` vẫn nguyên vẹn trong `saves`).
 - **Trên Android (Android 7.0+, `arm64-v8a`):**
-  - Cài mới: Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** → cài **`VLTK1-Offline-ARPG-v0.8.8-Android-Full.apk`**, sau đó cài đè **`VLTK1-Offline-ARPG-v1.0.1-Android-Lite.apk`** (hoặc cài trực tiếp `Android-Lite.apk` `v1.0.1` và để game tự tải dữ liệu `.pak` lần đầu).
-  - Máy đã có sẵn game: Chỉ cần cài đè **`VLTK1-Offline-ARPG-v1.0.1-Android-Lite.apk`** (~61.87 MiB, giữ nguyên toàn bộ `.pak` và nhân vật — **không gỡ bản cũ trước**).
+  - Cài mới: Chuẩn bị tối thiểu **4–5 GB bộ nhớ trống** → cài **`VLTK1-Offline-ARPG-v0.8.8-Android-Full.apk`**, sau đó cài đè **`VLTK1-Offline-ARPG-v1.0.2-Android-Lite.apk`** (hoặc cài trực tiếp `Android-Lite.apk` `v1.0.2` và để game tự tải dữ liệu `.pak` lần đầu).
+  - Máy đã có sẵn game: Chỉ cần cài đè **`VLTK1-Offline-ARPG-v1.0.2-Android-Lite.apk`** (~61.87 MiB, giữ nguyên toàn bộ `.pak` và nhân vật — **không gỡ bản cũ trước**).
   - Nếu cài qua ADB gặp lỗi stream gói lớn ~2 GB, dùng cờ `--no-streaming`:
     ```powershell
     adb install --no-streaming -r VLTK1-Offline-ARPG-v0.8.8-Android-Full.apk
     ```
 - **Trên iOS / iPadOS (iPhone, iPhone gập & iPad, iOS 15.0+):**
-  - **Khuyên dùng `iOS-Lite.ipa` (`v1.0.1`, ~24.23 MiB):** Cài nhanh qua **Sideloadly / AltStore / SideStore / TrollStore**, sau đó mở game sẽ tự tải các gói `.pak` từ GitHub (có lưu tiến độ resume & kiểm tra SHA-256).
-  - **`iOS-Full.ipa` (`v0.8.8`, ~2.00 GB):** Đóng sẵn toàn bộ `.pak` bên trong app (không cần mạng lần đầu, phù hợp **TrollStore** hoặc cài qua cáp USB bằng **Sideloadly**), sau đó cài đè `iOS-Lite.ipa` `v1.0.1` để cập nhật.
+  - **Khuyên dùng `iOS-Lite.ipa` (`v1.0.2`, ~20.62 MiB):** Cài nhanh qua **Sideloadly / AltStore / SideStore / TrollStore**, sau đó mở game sẽ tự tải các gói `.pak` từ GitHub (có lưu tiến độ resume & kiểm tra SHA-256).
+  - **`iOS-Full.ipa` (`v0.8.8`, ~2.00 GB):** Đóng sẵn toàn bộ `.pak` bên trong app (không cần mạng lần đầu, phù hợp **TrollStore** hoặc cài qua cáp USB bằng **Sideloadly**), sau đó cài đè `iOS-Lite.ipa` `v1.0.2` để cập nhật.
   - Tối ưu riêng giao diện **Foldable / iPhone / iPad** (nới zoom, bố cục cảm ứng thuận tay 2 ngón cái, né nếp gấp & vùng tai thỏ).
 
 ### Mã kiểm tra toàn vẹn (SHA-256)
-- **Bản mới nhất `v1.0.1` (Hotfix Lite):**
-  - `VLTK1-Offline-ARPG-v1.0.1-Windows-Portable-Lite.zip`: `439d7584f9a43dc6a07c23c2c884eb96538ea33574fa76661445c581e9f11fca`
-  - `VLTK1-Offline-ARPG.exe`: `051014136a39d14b55fefc5ca39743abd93dbcf7945a924db812d175447afe8b`
-  - `VLTK1-Offline-ARPG-v1.0.1-macOS-arm64-Lite.dmg`: `386f3a9b1d5bc6cd58132436f8d819cc094fd832061a886ded99403ae15f241f`
-  - `VLTK1-Offline-ARPG-v1.0.1-Android-Lite.apk`: `47db145b645fd5793c56b058e5918d39577f80c79ebef080ad7c5e35077f04ef`
-  - `VLTK1-Offline-ARPG-v1.0.1-iOS-Lite.ipa`: `bbfd8f98768c0fed73e7238b1c932383c83baa010442a629e5d0c4788a5f3807`
+- **Bản mới nhất `v1.0.2` (Lite):**
+  - `VLTK1-Offline-ARPG-v1.0.2-Windows-Portable-Lite.zip`: `66a35a8d32e8b632352ee8de5726ba5bec2d7a19a31acdabfebb1f9ea0ce2644`
+  - `VLTK1-Offline-ARPG.exe`: `68a59aafc11593e4cb9b237964218b470ae04780efcee0b80f179cd96a497db9`
+  - `VLTK1-Offline-ARPG-v1.0.2-macOS-arm64-Lite.dmg`: `46f7da0520cb44d82a98096d51de9a96cf7fcf1a823df487dd11a7941241c62d`
+  - `VLTK1-Offline-ARPG-v1.0.2-Android-Lite.apk`: `d6831e0522301606f4d81a790e6b52d41f7f8d7dd86a00589b734387bf9881a7`
+  - `VLTK1-Offline-ARPG-v1.0.2-iOS-Lite.ipa`: `27203fd188286ce074b6bf2328f6de295310251753fd02cacc9b9e34267ef589`
   - `vltk_update1.pak` *(giữ nguyên từ `v1.0.0`)*: `5ef32113f3facc6ecb7a26bd1dc7ca36925d6934574ab76dd001cd7e2f334da0`
 - **Gói cài mới trọn bộ `v0.8.8` (Full):**
   - `VLTK1-Offline-ARPG-v0.8.8-Windows-Portable-Full.zip`: `0033e2154f1bcad54a85e6ad66d691296d6406c830f8076f5dab80acd62d6b84`
